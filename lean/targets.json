@@ -9,5 +9,35 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261230-041556-4C87-SixColorStarEdgeColoringOfSubcubicMultigraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "62298fcfec8cb8d076b17d377b19c8e10072177e28c97632ec4460b43d04f4db",
+      "source": {
+        "revision": "7d947df4ebcbef1d0187289dbf0e0a04e9477710",
+        "path": "README.md",
+        "sha256": "85e9b0348b9f7d3c962d0fc9dc803d7597d149f0407b00517124c755bba62342",
+        "authors": [
+          "Zdeněk Dvořák",
+          "Bojan Mohar",
+          "Robert Šámal"
+        ],
+        "locator": "Open Problem Garden 37271, highlighted question on six colors",
+        "prior_credit": "Zdeněk Dvořák, Bojan Mohar and Robert Šámal proposed the bound in 2010. The path and cycle tests follow the independent definition by @datdzrgb. Here the two endpoint maps keep parallel edges distinct."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every finite loopless multigraph of maximum degree at most three admit a proper edge coloring with at most six colors in which every path or cycle of four edges receives at least three colors?",
+          "title": "Six colors for star edge coloring of subcubic multigraphs",
+          "value": "A positive answer would determine the optimal universal bound for subcubic multigraphs."
+        },
+        "zh": {
+          "statement": "每个最大度至多为三的有限无自环多重图，是否都能用至多六种颜色正常地给边着色，使每条四边路径和每个四边形都至少用到三种颜色？",
+          "title": "最大度至多为三的多重图能否用六色作星边着色",
+          "value": "肯定回答将确定最大度至多为三的多重图的最佳一致上界。"
+        }
+      }
+    }
+  }
 }
