@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "62298fcfec8cb8d076b17d377b19c8e10072177e28c97632ec4460b43d04f4db",
-      "source": {
-        "revision": "7d947df4ebcbef1d0187289dbf0e0a04e9477710",
-        "path": "README.md",
-        "sha256": "85e9b0348b9f7d3c962d0fc9dc803d7597d149f0407b00517124c755bba62342",
-        "authors": [
-          "Zdeněk Dvořák",
-          "Bojan Mohar",
-          "Robert Šámal"
-        ],
-        "locator": "Open Problem Garden 37271, highlighted question on six colors",
-        "prior_credit": "Zdeněk Dvořák, Bojan Mohar and Robert Šámal proposed the bound in 2010. The path and cycle tests follow the independent definition by @datdzrgb. Here the two endpoint maps keep parallel edges distinct."
-      },
       "reading": {
         "en": {
           "statement": "Does every finite loopless multigraph of maximum degree at most three admit a proper edge coloring with at most six colors in which every path or cycle of four edges receives at least three colors?",
@@ -37,7 +23,45 @@
           "title": "最大度至多为三的多重图能否用六色作星边着色",
           "value": "肯定回答将确定最大度至多为三的多重图的最佳一致上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty edge set is allowed. A path or cycle test with no such configuration is vacuous. Parallel edges are distinct.",
+        "correspondence": {
+          "conclusion": "There is a star edge coloring with a palette of size six. Unused colors are allowed.",
+          "correspondence": "The vertex types and edge types are finite. Distinct edge labels can have identical endpoints. Counting incident labels preserves multiplicity.",
+          "definitions": "Each edge has two endpoints, and distinct incident edges must have different colors. In a proper coloring two colors on four consecutive edges must alternate. The two injective vertex sequences represent a path and a cycle separately.",
+          "hypotheses": "All finite loopless multigraphs of maximum degree at most three.",
+          "reviewer": "site-review-3-zjO5dFWQ6HdAPM56LG8A86jg4uraItmJvo0h4LWxA",
+          "scope": "All finite loopless multigraphs of maximum degree at most three.",
+          "source_statement": "Does every finite loopless multigraph of maximum degree at most three admit a proper edge coloring with at most six colors in which every path or cycle of four edges receives at least three colors?"
+        },
+        "dependencies": "Finite types, endpoint maps, cyclic arithmetic on Fin 4 and injective vertex lists.",
+        "domains": "All finite loopless multigraphs of maximum degree at most three.",
+        "evidence": {
+          "audit_sha256": "12915a8befdaa9d9e7adbb492243538276763a48fb6e7a603a17000ac9204be0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "84028689b015ff27bcd1e80c5a3bd0717886a6f6bb53cb2151868437eeb2b468"
+        },
+        "nonvacuity": "A simple four-cycle meets the graph conditions and exercises the cycle constraint.",
+        "preparer": "site-publication-7d947df4ebcbef1d0187289dbf0e0a04e9477710",
+        "reviewer": "site-review-3-zjO5dFWQ6HdAPM56LG8A86jg4uraItmJvo0h4LWxA",
+        "source_sha256": "85e9b0348b9f7d3c962d0fc9dc803d7597d149f0407b00517124c755bba62342",
+        "target_digest": "62298fcfec8cb8d076b17d377b19c8e10072177e28c97632ec4460b43d04f4db"
+      },
+      "source": {
+        "authors": [
+          "Zdeněk Dvořák",
+          "Bojan Mohar",
+          "Robert Šámal"
+        ],
+        "locator": "Open Problem Garden 37271, highlighted question on six colors",
+        "path": "README.md",
+        "prior_credit": "Zdeněk Dvořák, Bojan Mohar and Robert Šámal proposed the bound in 2010. The path and cycle tests follow the independent definition by @datdzrgb. Here the two endpoint maps keep parallel edges distinct.",
+        "revision": "7d947df4ebcbef1d0187289dbf0e0a04e9477710",
+        "sha256": "85e9b0348b9f7d3c962d0fc9dc803d7597d149f0407b00517124c755bba62342"
+      },
+      "state": "ready",
+      "target_digest": "62298fcfec8cb8d076b17d377b19c8e10072177e28c97632ec4460b43d04f4db"
     }
   }
 }
